@@ -1,0 +1,16 @@
+{
+  "name": "spectrum-repro",
+  "version": "0.0.0",
+  "scripts": {
+    "test": "vitest",
+    "prepare": "npx playwright install"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.3.0",
+    "@vitest/browser-playwright": "4.0.6",
+    "react": "18.3.1",
+    "react-aria-components": "1.13.0",
+    "react-dom": "18.3.1",
+    "vitest": "4.0.6"
+  }
+}
